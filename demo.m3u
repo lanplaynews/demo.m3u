@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url=""
+#EXTINF:-1 tvg-name="Filme Teste - Big Buck Bunny" group-title="Filmes",Big Buck Bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Filme Teste - Sintel" group-title="Filmes",Sintel
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Teste 1" group-title="Canais",Canal Teste 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Canal Teste 2" group-title="Canais",Canal Teste 2
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
