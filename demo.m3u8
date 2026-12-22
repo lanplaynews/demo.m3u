@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Paisagem 1 - Cachoeira" group-title="Paisagens",Cachoeira Relaxante
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Paisagem 2 - Praia" group-title="Paisagens",Praia e Mar
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-name="Paisagem 3 - Floresta" group-title="Paisagens",Floresta
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Paisagem 4 - Por do Sol" group-title="Paisagens",Por do Sol
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
